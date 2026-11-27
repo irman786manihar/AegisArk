@@ -102,8 +102,7 @@ to securely manage credentials.
 ---
 
 # 👨‍💻 Developer
-
-MD Anas Ahmed
+Mohammad Imran
 
 ---
 
